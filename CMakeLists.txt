@@ -27,7 +27,8 @@ include(common/GLFW.cmake)
 #add_subdirectory(transformations)
 #add_subdirectory(shaders)
 #add_subdirectory(terrain)
-add_subdirectory(island)
+#add_subdirectory(island)
+add_subdirectory(forest)
 
 #--- C++ standard
 set(CMAKE_CXX_STANDARD 14)
